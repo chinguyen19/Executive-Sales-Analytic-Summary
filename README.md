@@ -22,7 +22,7 @@ My task was to engineer a Tableau dashboard that could seamlessly summarize key 
 
 To tackle this complex task, I started by performing extensive data preprocessing, which included cleansing, and enriching the data sources with the help of AI and Large Language Models, as well as using joins to merge multiple datasets into a singular, reliable source for analysis. With meticulous attention to detail, I employed advanced Tableau features such as parameters for dynamic views, complex calculations for deeper insights, and dual-axis charts for comparative analysis. I adhered to data visualization best practices to maintain an executive-friendly layout. Interactive elements like advanced tooltips and dynamic actions were integrated for a customizable user experience.
 
-<img src="tablesu.png">
+<img src="tablesu.png" width='300'>
 
 To deliver on the leadership needs, this dashboard has been meticulously crafted to provide:
 
